@@ -1,0 +1,394 @@
+{
+  "manifest_version": 1,
+  "verification_date": "2026-12-17",
+  "datasets": [
+    {
+      "dataset_id": "soi_abdb_district_boundary_v2025",
+      "publisher": "Survey of India",
+      "product": "Administrative Boundary Database (ABDB), District Boundary",
+      "product_code": "SOI/ABDB/VECTOR/50000/2025/DISTRICT/INDIA",
+      "source_page": "https://surveyofindia.gov.in/pages/administrative-boundary-data-base-abdb-",
+      "download_url": "https://surveyofindia.gov.in/documents/State_District_Subdistrict_PAN%20INDIA.rar",
+      "download_method": "HTTPS GET; TLS certificate verification enabled",
+      "downloaded_at": "2026-12-17",
+      "http_status": 200,
+      "content_type": "application/vnd.rar",
+      "source_filename": "State_District_Subdistrict_PAN_INDIA.rar",
+      "source_size_bytes": 202548037,
+      "source_sha256": "1712d555e8dfcc6fc976deaecf3754a41b46171d14a2fba1368e197110ee9bf3",
+      "archive_integrity": "7-Zip test passed; 19 files, 385524285 uncompressed bytes",
+      "metadata_url": "https://surveyofindia.gov.in/documents/Metadata_ABDB.zip",
+      "metadata_filename": "Metadata_ABDB.zip",
+      "metadata_http_status": 200,
+      "metadata_size_bytes": 38879,
+      "metadata_sha256": "1a14716b73f00fc8391f2708a7975c2f2c1ad4a4e91aafb6dce6546a039e9514",
+      "metadata_archive_integrity": "7-Zip test passed; contains district, state, subdistrict and village XLSX metadata",
+      "release": {
+        "metadata_identifier": "SOI/ABDB/VECTOR/50000/2025/DISTRICT/INDIA",
+        "metadata_publication_date": "2026-05-06",
+        "metadata_creation_temporal_extent": "2022-2025",
+        "metadata_description": "selected States/UTs harmonized with ORGI in 2024; named group harmonized in 2025"
+      },
+      "file_format": "RAR containing ESRI Shapefile components",
+      "district_layer": {
+        "files": [
+          {
+            "name": "District_Boundary.shp",
+            "size_bytes": 136838156,
+            "sha256": "5b92a7f1d8fe1c6f55c6a30fa62265d4036f100a1255dc60facaee01d305ffa5"
+          },
+          {
+            "name": "District_Boundary.shx",
+            "size_bytes": 6580,
+            "sha256": "fb473a9aacf0735729b3dfcfb3b5fdf8fc6be387eb6777ba84f73d6421a9b383"
+          },
+          {
+            "name": "District_Boundary.dbf",
+            "size_bytes": 488752,
+            "sha256": "67fbb20887ad5ae69b0680dc479803bd8e94bbcfe7a566ba3baa70360c3f9cb8"
+          },
+          {
+            "name": "District_Boundary.prj",
+            "size_bytes": 454,
+            "sha256": "4e0115a1711327038fc52f74a11a80ee1c399c8d84e8f0e5f54bf00b9fd20f16"
+          },
+          {
+            "name": "District_Boundary.cpg",
+            "size_bytes": 5,
+            "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+          },
+          {
+            "name": "District_Boundary.qmd",
+            "size_bytes": 666,
+            "sha256": "36082af476048a547b4a55a3f91ca50cee5994a96c23d33207ded66b6cef5d2b"
+          },
+          {
+            "name": "DISTRICT BOUNDARY.xlsx",
+            "size_bytes": 11250,
+            "sha256": "6b05a2497fa8e6dd196c8534f75f8d8dcd76307b0132807e939adb886b72b21d"
+          }
+        ],
+        "feature_count": 810,
+        "shapefile_record_type": "PolygonZ (ESRI shape type 15)",
+        "planar_geometry_types": {
+          "Polygon": 676,
+          "MultiPolygon": 134
+        },
+        "dbf_fields": [
+          "OBJECTID",
+          "STATE_UT",
+          "STATE_LGD",
+          "DISTRICT",
+          "DIST_LGD",
+          "REMARKS",
+          "Shape_Leng",
+          "Shape_Area",
+          "ROMANISED"
+        ],
+        "crs": {
+          "prj_name": "LCC_WGS84",
+          "prj_projection": "Lambert Conformal Conic 2SP",
+          "prj_datum": "WGS 84",
+          "prj_linear_unit": "metre",
+          "metadata_claim": "LCC-WGS84; EPSG:7755",
+          "crs_validation": "PRJ parses as custom LCC_WGS84; it is not exactly equal to EPSG:7755. Standard parallel parameters differ slightly (PRJ 12.472944/35.172806 vs EPSG registry 12.472955/35.1728044444). Projection method, WGS84 datum, Easting/Northing axis order, and metre units agree. The supplied coordinates and transformation using the literal PRJ parameters produce India-wide geographic bounds consistent with the named product. Do not assign EPSG:7755 to source coordinates without SoI confirmation.",
+          "prj_parameters": {
+            "latitude_of_origin": 24.0,
+            "central_meridian": 80.0,
+            "standard_parallel_1": 12.472944,
+            "standard_parallel_2": 35.172806,
+            "false_easting_m": 4000000.0,
+            "false_northing_m": 4000000.0
+          },
+          "epsg_7755_parameters": {
+            "latitude_of_origin": 24.0,
+            "central_meridian": 80.0,
+            "standard_parallel_1": 12.472955,
+            "standard_parallel_2": 35.1728044444444,
+            "false_easting_m": 4000000.0,
+            "false_northing_m": 4000000.0
+          },
+          "axis_order_and_units": "Easting, Northing; metres in both .prj and EPSG:7755 definition",
+          "coordinate_plausibility": "Source projected bounds and literal-.prj transformation yielded 68.262084–97.463135 E, 6.876003–37.167926 N; consistent with the dataset's India district coverage.",
+          "reprojection": "No derivative created. Original coordinates are in the literal .prj CRS. Reprojection is required for EPSG:4326 GeoJSON/API output; source CRS must remain custom until SoI resolves the parameter discrepancy.",
+          "prj_projected_bounds": [
+            2818364.2018,
+            2177526.7756,
+            5679118.5172,
+            5444563.2163
+          ],
+          "prj_transformed_wgs84_bounds_approx": [
+            68.262084,
+            6.876003,
+            97.463135,
+            37.167926
+          ]
+        },
+        "geometry_validation": {
+          "shapefile_and_index_records_match": true,
+          "empty_geometries": 0,
+          "invalid_geometries": 0,
+          "all_geometries_valid_under_shapely": true,
+          "pairwise_bbox_candidates": 2833,
+          "interior_overlaps_area_over_1m2": 0,
+          "total_xy_points": 5698883,
+          "no_geometry_repair_performed": true
+        },
+        "attributes_validation": {
+          "distinct_nonblank_state_lgd_codes": 36,
+          "rows_with_numeric_state_and_district_codes": 779,
+          "distinct_numeric_district_lgd_codes": 779,
+          "duplicate_numeric_state_district_code_pairs": 0,
+          "duplicate_district_names_within_state_among_identified_rows": 0,
+          "rows_with_blank_state_code": 28,
+          "rows_with_blank_district_name": 28,
+          "rows_without_numeric_district_lgd_code": 31,
+          "unresolved_rows": [
+            "28 disputed boundary features with blank state/district identifiers and REMARKS identifying disputed state boundaries",
+            "Mirpur and Muzaffarabad under state code 01 with DIST_LGD=NOT AVAILABLE",
+            "Delhi district label NAZUL with blank DIST_LGD"
+          ],
+          "unusable_identifier_objectids": {
+            "disputed_boundary_fragments": [
+              26,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61
+            ],
+            "district_labels_without_lgd_code": [
+              {
+                "objectid": 4,
+                "name": "MIRPUR",
+                "state_lgd": "01",
+                "district_lgd": "NOT AVAILABLE"
+              },
+              {
+                "objectid": 5,
+                "name": "MUZAFFARABAD",
+                "state_lgd": "01",
+                "district_lgd": "NOT AVAILABLE"
+              },
+              {
+                "objectid": 179,
+                "name": "NAZUL",
+                "state_lgd": "07",
+                "district_lgd": null
+              }
+            ]
+          },
+          "state_names_and_counts_are_source_attributes_only": true
+        }
+      },
+      "license_status": "unresolved: dataset metadata marks accessConstraints and useConstraints copyright; the Geospatial Data Guidelines 2021 broadly liberalize storage, processing, publication and digital display of boundary data, while SoI's website Copyright Policy says reproduction requires written permission. No package-specific interpretation or permission was obtained.",
+      "reconciliation_status": "partially_reconciled_against_user_provided_LGD_report_2026-12-17",
+      "validation_status": "partially_verified",
+      "limitations": [
+        "810 shape records are not asserted to be 810 current districts; 31 records lack a usable district LGD identifier.",
+        "LGD report comparison found only 6 SoI features with both numeric state/district code and normalized district-name agreement; code/name and state/code conflicts remain unresolved.",
+        "The official metadata describes a 2022-2025 temporal extent and staged ORGI harmonization, so the vintage is not a single uniform effective date.",
+        "The CRS claimed in the metadata workbook does not exactly match the supplied PRJ parameters."
+      ],
+      "forensic_field_semantics": {
+        "dbf_header_verified": true,
+        "field_types_and_widths": {
+          "OBJECTID": "N(10,0)",
+          "STATE_UT": "C(50)",
+          "STATE_LGD": "C(50)",
+          "DISTRICT": "C(50)",
+          "DIST_LGD": "C(50)",
+          "REMARKS": "C(100)",
+          "Shape_Leng": "N(19,11)",
+          "Shape_Area": "N(19,11)",
+          "ROMANISED": "C(254)"
+        },
+        "package_dictionary_found": false,
+        "supplied_metadata_defines_dbf_fields": false,
+        "official_service_schema_evidence": "Government of India BharatMapService district layer publishes DIST_LGD and STATE_LGD aliases; this supports intended schema semantics but is not a version-specific dictionary for the downloaded SoI package.",
+        "official_service_metadata_url": "https://mapservice.gov.in/gismapservice/rest/services/BharatMapService/Admin_Boundary_District/MapServer/1",
+        "semantics_status": "intended_LGD_aliases_supported_but_package_values_unverified",
+        "census_2011_code_evidence": {
+          "same_name_candidates_with_dist_lgd_equal_pdf_census_2011": 531,
+          "unique_same_name_candidates_with_equal_code": 527,
+          "ambiguous_same_name_candidates_with_equal_code": 4,
+          "prior_count_superseded": [
+            525,
+            520
+          ],
+          "interpretation": "Full row-span parsing reconstructing wrapped cells increased the earlier extraction count; candidate codes come from the LGD PDF Census 2011 column and were not checked against the Census workbook. Do not redefine SoI identifiers."
+        }
+      },
+      "identifier_audit_artifact": {
+        "path": "backend/data/geography/processed/soi_identifier_crosswalk_audit.csv",
+        "git_ignored_local_artifact": true,
+        "rows": 810,
+        "sha256": "403e0177320e8b65fd82261aa4c0a9f7b3a6ff069b8938caddd1989b66de3971",
+        "verified_feature_matches": 0,
+        "reconciliation_class_counts": {
+          "EXACT_CODE_AND_NAME_CANDIDATE": 6,
+          "IDENTIFIER_PAIR_NAME_CONFLICT": 177,
+          "CROSS_STATE_CODE_CONFLICT": 589,
+          "NAME_ONLY_CANDIDATE": 7,
+          "UNUSABLE_IDENTIFIER": 31
+        },
+        "census_code_signal": {
+          "equal_same_name_candidates": 531,
+          "unique": 527,
+          "ambiguous": 4
+        },
+        "candidate_rule": "normalized name and/or comparison-only numeric codes; no source values rewritten",
+        "census_primary_directory_inspected": false
+      }
+    },
+    {
+      "dataset_id": "lgd_district_directory_current",
+      "publisher": "Ministry of Panchayati Raj / Local Government Directory",
+      "source_page": "https://lgdirectory.gov.in/downloadDirectory.do",
+      "source_size_bytes": 64917,
+      "source_sha256": "d45a2da8661752d8cf40c7d9062da278f372188e8ab9b7f14079042f76f9b0cd",
+      "ogd_resource_page": "https://data.gov.in/resource/local-government-directory-lgd-districts",
+      "ogd_resource_id": "37231365-78ba-44d5-ac22-3deec40b9197",
+      "ogd_catalog_last_updated": "2026-12-16",
+      "download_status": "user_provided_official_report_pdf_inspected",
+      "attempts": [
+        {
+          "method": "GET official LGD download form",
+          "http_status": 200,
+          "result": "form exposes district/state report options but requires CAPTCHA before report generation; no CAPTCHA submitted"
+        },
+        {
+          "method": "GET published OGD district API, limit=all",
+          "result": "read timeout after 90 seconds; no file obtained"
+        },
+        {
+          "method": "GET published OGD district API, limit=1000",
+          "result": "read timeout after 30 seconds; no file obtained"
+        },
+        {
+          "method": "GET static CSV path embedded in OGD page",
+          "http_status": 403,
+          "result": "forbidden; did not retry with access-control workarounds"
+        },
+        {
+          "method": "User supplied the official report PDF downloaded through the supported LGD report flow",
+          "result": "PDF inspected; its BIRT/iText metadata records report creation/modification at 2026-12-17 09:25:02 +05:30. No independent HTTP response headers or server-side download receipt were provided."
+        }
+      ],
+      "file": {
+        "source_filename": "allDistrictofIndia2026_12_17_09_25_02_136.pdf",
+        "managed_copy": "backend/data/geography/source/lgd_district_directory_2026-12-17.pdf",
+        "source_type": "user-provided file; PDF title is Local Government Directory / All Districts of India; Creator is BIRT Report Engine; Producer is iText 2.1.7",
+        "source_url": "https://lgdirectory.gov.in/downloadDirectory.do",
+        "size_bytes": 64917,
+        "sha256": "d45a2da8661752d8cf40c7d9062da278f372188e8ab9b7f14079042f76f9b0cd",
+        "page_count": 37,
+        "report_generated_at": "2026-12-17T09:25:02+05:30",
+        "downloaded_at": "not independently recorded; user-supplied file timestamp is not treated as authoritative server evidence"
+      },
+      "report_date": "2026-12-17",
+      "district_count": 790,
+      "state_ut_count": 36,
+      "columns": [
+        "S.No.",
+        "State Code",
+        "State Name (In English)",
+        "District Code",
+        "District Name (In English)",
+        "Census 2001 Code",
+        "Census 2011 Code"
+      ],
+      "validation": {
+        "extraction_method": "pypdf 7.4.1 text placement grouping; row codes read from serial-aligned baselines; wrapped state names were reconciled across continuation lines; state code 38 full label reconstructed from adjacent PDF text; state code 16 contamination removed",
+        "rows_extracted": 790,
+        "serials_contiguous_1_through_790": true,
+        "nonempty_valid_state_and_district_codes": 790,
+        "unique_state_district_code_pairs": 790,
+        "duplicate_state_district_pairs": 0,
+        "unique_district_code_values": 790,
+        "duplicate_district_codes": 0,
+        "state_codes_map_to_one_state_name": true,
+        "name_or_code_only_match_not_promoted_to_verified_identity": true,
+        "independent_forensic_recheck": {
+          "method": "pypdf text-placement visitor; row serials identified independently and codes sampled from their PDF column x-coordinate bands",
+          "all_37_pages_processed": true,
+          "rows_recovered": 790,
+          "serial_range": "1-790",
+          "serials_unique_and_contiguous": true,
+          "state_and_district_code_columns_confirmed": true,
+          "district_code_column_example": {
+            "serial": 435,
+            "state_code": "27",
+            "district_code": "496",
+            "district_name": "Solapur",
+            "census_2011_code": "526",
+            "page": 20
+          },
+          "column_shift_or_leading_zero_loss_detected": false,
+          "effective_date_established": false
+        }
+      },
+      "reconciliation": {
+        "source_boundary_features": 810,
+        "soi_rows_with_numeric_state_and_district_code": 779,
+        "exact_code_pairs": 183,
+        "exact_code_and_normalized_name_matches": 6,
+        "exact_code_pair_name_mismatches": 177,
+        "soi_district_code_found_under_different_state_code": 589,
+        "soi_district_codes_absent_from_lgd_snapshot": 7,
+        "soi_rows_without_numeric_district_code": 31,
+        "lgd_pairs_without_exact_soi_pair": 607,
+        "lgd_district_codes_absent_from_soi_numeric_codes": 18,
+        "duplicate_exact_matches": 0,
+        "state_name_mismatches_among_exact_code_pairs": 0,
+        "unmatched_and_mismatch_statuses_are_not_name_forced": true,
+        "interpretation": "Previous numeric candidate statistics reproduced using the verified District Code column. 525 SoI DIST_LGD values also equal Census 2011 codes among same-name PDF candidates (520 uniquely same-name); likely SoI code-field mapping/vintage issue. Source field semantics remain unresolved and no matches were forced."
+      },
+      "license_status": "PDF has no explicit license terms. Resource-specific permission for redistribution/production remains unverified.",
+      "validation_status": "partially_verified"
+    }
+  ],
+  "license_assessment": {
+    "source_urls": [
+      "https://surveyofindia.gov.in/pages/administrative-boundary-data-base-abdb-",
+      "https://surveyofindia.gov.in/pages/copyright-policy",
+      "https://surveyofindia.gov.in/pages/terms-and-conditions",
+      "https://surveyofindia.gov.in/UserFiles/files/New%20Guidelines%20on%20Geospatial%20Data.pdf"
+    ],
+    "package_constraint": "DISTRICT BOUNDARY.xlsx says accessConstraints=copyright and useConstraints=copyright; generic SoI website Copyright Policy says reproduction of website material needs written permission.",
+    "policy_context": "The 15-Feb-2021 Geospatial Data Guidelines (paragraphs 8(ii), 8(xi), 8(xiii)) broadly allow geospatial storage, processing, publication and digital display/printing of political boundary data. The exact interaction with the package metadata copyright flag and SoI's generic Copyright Policy for this downloaded package was not authoritatively resolved.",
+    "status": "unresolved",
+    "academic_research": "unresolved",
+    "hackathon_demonstration": "unresolved",
+    "modification_reprojection": "unresolved",
+    "application_storage": "unresolved",
+    "public_web_deployment": "unresolved",
+    "derived_file_redistribution": "unresolved",
+    "clarification_authority": "Surveyor General of India / SoI Geospatial Directorate or GRF & Geo-spatial Data Exchange Division; request a written product-specific response, and escalate policy interpretation to DST/Geospatial Data Promotion and Development Committee if needed."
+  },
+  "production_imported": false,
+  "database_connected": false,
+  "geography_api_enabled": false
+}

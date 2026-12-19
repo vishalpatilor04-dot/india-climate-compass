@@ -1,0 +1,1609 @@
+{
+  "schema_version": 1,
+  "dataset": "IMD daily gridded rainfall 0.25 degree",
+  "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+  "method": "POST",
+  "request_field": "RF25",
+  "reference_year": 2024,
+  "years": [
+    {
+      "year": 1991,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1991"
+      },
+      "last_attempt_at": "2026-12-19T09:07:52.182599+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "fd5f8309d02f0875fbb5b43663d7d7f38a5d1e7911ac4b72dc80897f82895377",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1991.nc",
+      "size_bytes": 25431832,
+      "sha256": "fd5f8309d02f0875fbb5b43663d7d7f38a5d1e7911ac4b72dc80897f82895377",
+      "acquired_at": "2026-12-19T09:08:03.836155+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1991-01-01",
+        "date_end": "1991-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1992,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1992"
+      },
+      "last_attempt_at": "2026-12-19T09:08:04.347719+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "e5d0c389573e7d006923b9ef16bc67f631061a10da03b25949551a03dff7da61",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1992.nc",
+      "size_bytes": 25501500,
+      "sha256": "e5d0c389573e7d006923b9ef16bc67f631061a10da03b25949551a03dff7da61",
+      "acquired_at": "2026-12-19T09:08:17.260295+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1992-01-01",
+        "date_end": "1992-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1993,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1993"
+      },
+      "last_attempt_at": "2026-12-19T09:08:17.772181+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "2fedcb184f08989672037d06485666b18165f244aead36c46e8a6a8df58b8f3c",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1993.nc",
+      "size_bytes": 25431832,
+      "sha256": "2fedcb184f08989672037d06485666b18165f244aead36c46e8a6a8df58b8f3c",
+      "acquired_at": "2026-12-19T09:08:31.354909+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1993-01-01",
+        "date_end": "1993-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1994,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1994"
+      },
+      "last_attempt_at": "2026-12-19T09:08:31.863529+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "153f742dc9596d413af259e114d83aa415c0ba3ef7f22ed3f60d8854d71a92f3",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1994.nc",
+      "size_bytes": 25431832,
+      "sha256": "153f742dc9596d413af259e114d83aa415c0ba3ef7f22ed3f60d8854d71a92f3",
+      "acquired_at": "2026-12-19T09:08:44.536425+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1994-01-01",
+        "date_end": "1994-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1995,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1995"
+      },
+      "last_attempt_at": "2026-12-19T09:08:45.051291+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "ee769ab54c2d02e7f6db23fd440ceef107f4a3d79308ee34d5ad1015df813e0c",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1995.nc",
+      "size_bytes": 25431832,
+      "sha256": "ee769ab54c2d02e7f6db23fd440ceef107f4a3d79308ee34d5ad1015df813e0c",
+      "acquired_at": "2026-12-19T09:08:56.753058+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1995-01-01",
+        "date_end": "1995-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1996,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1996"
+      },
+      "last_attempt_at": "2026-12-19T09:08:57.261000+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "606d5eaa75bf96cf698330ae137a42f244b1e0850178f14460c3f8d3a47ec589",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1996.nc",
+      "size_bytes": 25501500,
+      "sha256": "606d5eaa75bf96cf698330ae137a42f244b1e0850178f14460c3f8d3a47ec589",
+      "acquired_at": "2026-12-19T09:09:08.547192+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1996-01-01",
+        "date_end": "1996-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1997,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1997"
+      },
+      "last_attempt_at": "2026-12-19T09:09:09.055874+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "0edb75fb4fb6f215811e34480d09e1d8d6487d7a0166cedb3d05b38f2e439724",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1997.nc",
+      "size_bytes": 25431832,
+      "sha256": "0edb75fb4fb6f215811e34480d09e1d8d6487d7a0166cedb3d05b38f2e439724",
+      "acquired_at": "2026-12-19T09:09:20.949699+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1997-01-01",
+        "date_end": "1997-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1998,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1998"
+      },
+      "last_attempt_at": "2026-12-19T09:09:21.459941+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "dbcc01ec2d44f22f94d74009da38c7f936920534bf6d7206ea73fc1bf5c0fd7d",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1998.nc",
+      "size_bytes": 25431832,
+      "sha256": "dbcc01ec2d44f22f94d74009da38c7f936920534bf6d7206ea73fc1bf5c0fd7d",
+      "acquired_at": "2026-12-19T09:09:33.023269+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1998-01-01",
+        "date_end": "1998-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 1999,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "1999"
+      },
+      "last_attempt_at": "2026-12-19T09:09:33.530018+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "636961db4399dbb3c51caba7c815ccfecb361cd271cce767825862e2e6920884",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_1999.nc",
+      "size_bytes": 25431832,
+      "sha256": "636961db4399dbb3c51caba7c815ccfecb361cd271cce767825862e2e6920884",
+      "acquired_at": "2026-12-19T09:09:44.963608+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "1999-01-01",
+        "date_end": "1999-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2000,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2000"
+      },
+      "last_attempt_at": "2026-12-19T09:09:45.474249+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "eee32b28de22dee336d1b414a8b6a3f420e3dfcfb7ca6186d56a3a02dd344782",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2000.nc",
+      "size_bytes": 25501500,
+      "sha256": "eee32b28de22dee336d1b414a8b6a3f420e3dfcfb7ca6186d56a3a02dd344782",
+      "acquired_at": "2026-12-19T09:09:55.470380+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2000-01-01",
+        "date_end": "2000-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2001,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2001"
+      },
+      "last_attempt_at": "2026-12-19T09:09:55.976346+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "f3e0536f688908cfbcd5bc8272362c4bf238aac198e607220071867899b7f175",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2001.nc",
+      "size_bytes": 25431832,
+      "sha256": "f3e0536f688908cfbcd5bc8272362c4bf238aac198e607220071867899b7f175",
+      "acquired_at": "2026-12-19T09:10:05.996062+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2001-01-01",
+        "date_end": "2001-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2002,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2002"
+      },
+      "last_attempt_at": "2026-12-19T09:10:06.506627+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "4c61fdae1ea69b733cdfe2a27ebadbfa79f11aea2ae5ef4cf2e99624f7f1efdb",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2002.nc",
+      "size_bytes": 25431832,
+      "sha256": "4c61fdae1ea69b733cdfe2a27ebadbfa79f11aea2ae5ef4cf2e99624f7f1efdb",
+      "acquired_at": "2026-12-19T09:10:16.855018+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2002-01-01",
+        "date_end": "2002-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2003,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2003"
+      },
+      "last_attempt_at": "2026-12-19T09:10:17.368353+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "f215e6182fb15f1e2b59da09e408fa10d23cca6c3041aea54adb878d784b64d2",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2003.nc",
+      "size_bytes": 25431832,
+      "sha256": "f215e6182fb15f1e2b59da09e408fa10d23cca6c3041aea54adb878d784b64d2",
+      "acquired_at": "2026-12-19T09:10:28.722171+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2003-01-01",
+        "date_end": "2003-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2004,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2004"
+      },
+      "last_attempt_at": "2026-12-19T09:10:29.235025+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "1ab45a65b10277e415dc06965008156637777a79b86367cf45329b2718545935",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2004.nc",
+      "size_bytes": 25501500,
+      "sha256": "1ab45a65b10277e415dc06965008156637777a79b86367cf45329b2718545935",
+      "acquired_at": "2026-12-19T09:10:40.521388+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2004-01-01",
+        "date_end": "2004-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2005,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2005"
+      },
+      "last_attempt_at": "2026-12-19T09:10:41.028255+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "c6de4f7b35238f6c9fca22950934390ac8f08f630fe0bfb3c90cc62849f9cc50",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2005.nc",
+      "size_bytes": 25431832,
+      "sha256": "c6de4f7b35238f6c9fca22950934390ac8f08f630fe0bfb3c90cc62849f9cc50",
+      "acquired_at": "2026-12-19T09:10:52.689783+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2005-01-01",
+        "date_end": "2005-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2006,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2006"
+      },
+      "last_attempt_at": "2026-12-19T09:10:53.198191+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "8caf5b4fa2900a2be070f87b760a84297d686e74ee0dacded6c2944451e1d9f1",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2006.nc",
+      "size_bytes": 25431832,
+      "sha256": "8caf5b4fa2900a2be070f87b760a84297d686e74ee0dacded6c2944451e1d9f1",
+      "acquired_at": "2026-12-19T09:11:05.754047+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2006-01-01",
+        "date_end": "2006-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2007,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2007"
+      },
+      "last_attempt_at": "2026-12-19T09:11:06.261037+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "f4430feb443d8f8e8d8882e8c52ebe738f20aefea269bd7a10aa14e5da799ef8",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2007.nc",
+      "size_bytes": 25431832,
+      "sha256": "f4430feb443d8f8e8d8882e8c52ebe738f20aefea269bd7a10aa14e5da799ef8",
+      "acquired_at": "2026-12-19T09:11:21.565976+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2007-01-01",
+        "date_end": "2007-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2008,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2008"
+      },
+      "last_attempt_at": "2026-12-19T09:11:22.075978+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "345079a1a4c84a3d0ca198f46693384767e9639c05f131e40de4d5a649931279",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2008.nc",
+      "size_bytes": 25501500,
+      "sha256": "345079a1a4c84a3d0ca198f46693384767e9639c05f131e40de4d5a649931279",
+      "acquired_at": "2026-12-19T09:11:38.193884+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2008-01-01",
+        "date_end": "2008-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2009,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2009"
+      },
+      "last_attempt_at": "2026-12-19T09:11:38.706205+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "109c02519016c3e12e248d8032f6baebc4a3635a163dbf13d374b582f43e0486",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2009.nc",
+      "size_bytes": 25431832,
+      "sha256": "109c02519016c3e12e248d8032f6baebc4a3635a163dbf13d374b582f43e0486",
+      "acquired_at": "2026-12-19T09:11:53.523300+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2009-01-01",
+        "date_end": "2009-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2010,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2010"
+      },
+      "last_attempt_at": "2026-12-19T09:11:54.032312+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "fe7ea2aba9dab02865684040e9c1abfd1402481feac214c78b5bd94cf881b84b",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2010.nc",
+      "size_bytes": 25431832,
+      "sha256": "fe7ea2aba9dab02865684040e9c1abfd1402481feac214c78b5bd94cf881b84b",
+      "acquired_at": "2026-12-19T09:12:04.856476+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2010-01-01",
+        "date_end": "2010-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2011,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2011"
+      },
+      "last_attempt_at": "2026-12-19T09:12:05.362113+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "925e06db22b6797afd393b781e834ee8016cf8850b2501f73dbb13e6c2c936de",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2011.nc",
+      "size_bytes": 25431832,
+      "sha256": "925e06db22b6797afd393b781e834ee8016cf8850b2501f73dbb13e6c2c936de",
+      "acquired_at": "2026-12-19T09:12:17.943388+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2011-01-01",
+        "date_end": "2011-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2012,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2012"
+      },
+      "last_attempt_at": "2026-12-19T09:12:18.454947+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "7708a4846e8ef0664962c7042e886f3a5f055af365d536782eff63760dc3f666",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2012.nc",
+      "size_bytes": 25501500,
+      "sha256": "7708a4846e8ef0664962c7042e886f3a5f055af365d536782eff63760dc3f666",
+      "acquired_at": "2026-12-19T09:12:33.932279+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2012-01-01",
+        "date_end": "2012-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2013,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2013"
+      },
+      "last_attempt_at": "2026-12-19T09:12:34.442787+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "2042932a2aea8288bbf45482272f65b9225e8aafa9a44cf06c65962007f8bc79",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2013.nc",
+      "size_bytes": 25431832,
+      "sha256": "2042932a2aea8288bbf45482272f65b9225e8aafa9a44cf06c65962007f8bc79",
+      "acquired_at": "2026-12-19T09:12:47.767869+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2013-01-01",
+        "date_end": "2013-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2014,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2014"
+      },
+      "last_attempt_at": "2026-12-19T09:12:48.277099+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "9ecca0e9049f0e6cf366a44420e2e7361bff67bf97ae43c6502999b25da76457",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2014.nc",
+      "size_bytes": 25431832,
+      "sha256": "9ecca0e9049f0e6cf366a44420e2e7361bff67bf97ae43c6502999b25da76457",
+      "acquired_at": "2026-12-19T09:13:00.934381+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2014-01-01",
+        "date_end": "2014-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2015,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2015"
+      },
+      "last_attempt_at": "2026-12-19T09:13:01.440075+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "c276ce7ebff1d74d79123a7c777d9ef61c3c5765aa3b6db464ff6224b30a3926",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2015.nc",
+      "size_bytes": 25431832,
+      "sha256": "c276ce7ebff1d74d79123a7c777d9ef61c3c5765aa3b6db464ff6224b30a3926",
+      "acquired_at": "2026-12-19T09:13:12.022497+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2015-01-01",
+        "date_end": "2015-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2016,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2016"
+      },
+      "last_attempt_at": "2026-12-19T09:13:12.530600+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "e5b0ba1feb2bf10a3347091867237b1c480a71cbd8087037ef846e4346cbcdef",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2016.nc",
+      "size_bytes": 25501500,
+      "sha256": "e5b0ba1feb2bf10a3347091867237b1c480a71cbd8087037ef846e4346cbcdef",
+      "acquired_at": "2026-12-19T09:13:22.527724+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2016-01-01",
+        "date_end": "2016-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2017,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2017"
+      },
+      "last_attempt_at": "2026-12-19T09:13:23.036417+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "49786e2d2b661c5d3bcfb3ffd90385c1133ec27a8a04bf272ff2df5029106a9c",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2017.nc",
+      "size_bytes": 25431832,
+      "sha256": "49786e2d2b661c5d3bcfb3ffd90385c1133ec27a8a04bf272ff2df5029106a9c",
+      "acquired_at": "2026-12-19T09:13:33.993685+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2017-01-01",
+        "date_end": "2017-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2018,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2018"
+      },
+      "last_attempt_at": "2026-12-19T09:13:34.500274+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "26bd53aeb2d6f3f7d39516c41606db005dede474906b33462d1a0caef69cd6ec",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2018.nc",
+      "size_bytes": 25431832,
+      "sha256": "26bd53aeb2d6f3f7d39516c41606db005dede474906b33462d1a0caef69cd6ec",
+      "acquired_at": "2026-12-19T09:13:44.788985+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2018-01-01",
+        "date_end": "2018-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2019,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2019"
+      },
+      "last_attempt_at": "2026-12-19T09:13:45.299229+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "c551c563b3514d492a2de94c706c1c254d5826656738b4a8e7dbd83841344a5b",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2019.nc",
+      "size_bytes": 25431832,
+      "sha256": "c551c563b3514d492a2de94c706c1c254d5826656738b4a8e7dbd83841344a5b",
+      "acquired_at": "2026-12-19T09:13:57.670326+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2019-01-01",
+        "date_end": "2019-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2020,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2020"
+      },
+      "last_attempt_at": "2026-12-19T09:13:58.179603+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25501500,
+      "download_sha256": "2e567f0f71f3a1936ba11d61a0214fc3927c7b969ee5669d14959aa0b6b026dc",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2020.nc",
+      "size_bytes": 25501500,
+      "sha256": "2e567f0f71f3a1936ba11d61a0214fc3927c7b969ee5669d14959aa0b6b026dc",
+      "acquired_at": "2026-12-19T09:14:10.646517+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2020-01-01",
+        "date_end": "2020-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2021,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2021"
+      },
+      "last_attempt_at": "2026-12-19T09:14:11.154597+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "fb0f291fa7e214a7811023a9309cead67233b6b4e0bfcc5b277643f976f68374",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2021.nc",
+      "size_bytes": 25431832,
+      "sha256": "fb0f291fa7e214a7811023a9309cead67233b6b4e0bfcc5b277643f976f68374",
+      "acquired_at": "2026-12-19T09:14:26.306307+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2021-01-01",
+        "date_end": "2021-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2022,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2022"
+      },
+      "last_attempt_at": "2026-12-19T09:14:26.815263+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "83ae0d4e48f3a408eec3b54844476d406faf70928dc13c79f0bd085e3b0224b8",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2022.nc",
+      "size_bytes": 25431832,
+      "sha256": "83ae0d4e48f3a408eec3b54844476d406faf70928dc13c79f0bd085e3b0224b8",
+      "acquired_at": "2026-12-19T09:14:40.265500+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2022-01-01",
+        "date_end": "2022-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544615,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2023,
+      "status": "verified",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2023"
+      },
+      "last_attempt_at": "2026-12-19T09:14:40.774154+00:00",
+      "http_status": 200,
+      "download_size_bytes": 25431832,
+      "download_sha256": "1fa0cbcb56769fd3cd2702e36dc3ee1b81b74755b77c7f058c70dfc3afb82831",
+      "content_type": "application/octet-stream",
+      "filename": "imd_rainfall_2023.nc",
+      "size_bytes": 25431832,
+      "sha256": "1fa0cbcb56769fd3cd2702e36dc3ee1b81b74755b77c7f058c70dfc3afb82831",
+      "acquired_at": "2026-12-19T09:14:52.356781+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 365
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2023-01-01",
+        "date_end": "2023-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "standard",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4544694,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      }
+    },
+    {
+      "year": 2024,
+      "status": "verified",
+      "filename": "imd_rainfall_2024.nc",
+      "size_bytes": 25501532,
+      "sha256": "1ef02aeba5694dbb57a6cca23a3c2cc11740affb185137c1eacbeab59893228a",
+      "source_url": "https://www.imdpune.gov.in/cmpg/Griddata/RF25.php",
+      "method": "POST",
+      "form": {
+        "RF25": "2024"
+      },
+      "http_status": 200,
+      "acquired_at": "2026-12-19T08:57:44.774067+00:00",
+      "validation": {
+        "dimensions": {
+          "LONGITUDE": 135,
+          "LATITUDE": 129,
+          "TIME": 366
+        },
+        "variable": "RAINFALL",
+        "units": "mm",
+        "date_start": "2024-01-01",
+        "date_end": "2024-12-31",
+        "time_units": "days since 1900-12-31 00:00:00",
+        "calendar": "GREGORIAN",
+        "calendar_semantics": "Gregorian; source metadata preserved verbatim",
+        "latitude_count": 129,
+        "longitude_count": 135,
+        "latitude_range": [
+          6.5,
+          38.5
+        ],
+        "longitude_range": [
+          66.5,
+          100.0
+        ],
+        "missing_markers": [
+          -999.0
+        ],
+        "masked_value_count": 4557066,
+        "cross_year_consistency": "passed: exact coordinate arrays; strict variable, dimensions, units, time units, and missing markers; standard/gregorian calendar semantics equivalent"
+      },
+      "acquisition_date_note": "Copied from Phase 2B temporary validation sample; original acquisition timestamp was not recorded.",
+      "last_attempt_at": "2026-12-19T08:57:32.883871+00:00",
+      "download_size_bytes": 25501532,
+      "download_sha256": "1ef02aeba5694dbb57a6cca23a3c2cc11740affb185137c1eacbeab59893228a",
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

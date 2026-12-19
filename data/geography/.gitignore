@@ -1,0 +1,11 @@
+source/*.rar
+source/*.zip
+source/*.pdf
+source/*.shp
+source/*.shx
+source/*.dbf
+source/*.prj
+source/*.cpg
+source/*.gdb/
+source/*.gpkg
+processed/*
